@@ -15,9 +15,9 @@ website:
       - href: reports.qmd
         text: Reports
       - href: projects.qmd
-        text: Research Projects
+        text: Projects
       - href: papers.qmd
-        text: Paper companions
+        text: Papers
       - href: software.qmd
         text: Software
     right:

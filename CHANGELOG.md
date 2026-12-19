@@ -26,3 +26,4 @@ entries are dated, newest first.
 - The site renders only the `.qmd` pages, so `CHANGELOG.md` is no longer a page of the site.
 - The paper companions carry the titles of their papers and link to their documentation sites,
   which hold the plots.
+- The menu names the two new sections "Projects" and "Papers"; their pages keep the full titles.
