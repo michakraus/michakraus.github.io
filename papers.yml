@@ -1,17 +1,17 @@
-- title: "paper-srk-methods-for-degenerate-lagrangian-systems"
-  path: https://github.com/michakraus/paper-srk-methods-for-degenerate-lagrangian-systems
+- title: "Symplectic Runge–Kutta Methods for Degenerate Lagrangian Systems"
+  path: https://michakraus.github.io/paper-srk-methods-for-degenerate-lagrangian-systems/stable/
   description: >-
-    Companion to the paper *Symplectic Runge–Kutta Methods for Degenerate Lagrangian Systems*:
-    the numerical experiments and their plots.
+    The numerical experiments of the paper and their plots, with the integrators of
+    GeometricIntegrators.jl and the problems of GeometricProblems.jl.
 
-- title: "paper-spark-methods-for-degenerate-lagrangian-systems"
-  path: https://github.com/michakraus/paper-spark-methods-for-degenerate-lagrangian-systems
+- title: "SPARK Methods for Degenerate Lagrangian Systems"
+  path: https://michakraus.github.io/paper-spark-methods-for-degenerate-lagrangian-systems/stable/
   description: >-
-    Companion to the paper *SPARK Methods for Degenerate Lagrangian Systems*: the numerical
-    experiments and their plots.
+    The numerical experiments of the paper and their plots, with the integrators of
+    GeometricIntegrators.jl and the problems of GeometricProblems.jl.
 
-- title: "paper-degenerate-variational-integrators"
-  path: https://github.com/michakraus/paper-degenerate-variational-integrators
+- title: "Degenerate Variational Integrators"
+  path: https://michakraus.github.io/paper-degenerate-variational-integrators/stable/
   description: >-
-    Companion to the paper *Degenerate Variational Integrators*: the numerical experiments and
-    their plots.
+    The numerical experiments of the paper and their plots, with the integrators of
+    GeometricIntegrators.jl and the problems of GeometricProblems.jl.

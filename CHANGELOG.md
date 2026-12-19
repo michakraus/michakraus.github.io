@@ -24,3 +24,5 @@ entries are dated, newest first.
   holds ResearchHarness, linked to its repository. quarto-report is no longer listed.
 - The introductory sentence of the reports section is removed.
 - The site renders only the `.qmd` pages, so `CHANGELOG.md` is no longer a page of the site.
+- The paper companions carry the titles of their papers and link to their documentation sites,
+  which hold the plots.
