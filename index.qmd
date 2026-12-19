@@ -33,6 +33,9 @@ listing:
 
 ## Reports
 
+AI-assisted reports on topics tangential to my research – outside my core focus, but shared in
+case they spark ideas elsewhere.
+
 ::: {#recent-reports}
 :::
 
