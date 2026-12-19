@@ -1,0 +1,20 @@
+- title: "ParticleRemapping.jl"
+  path: https://github.com/michakraus/ParticleRemapping.jl
+  description: >-
+    Symplectic remapping, projection and redistribution of weighted particle-in-cell markers.
+
+- title: "VlasovReductionBenchmark.jl"
+  path: https://github.com/michakraus/VlasovReductionBenchmark.jl
+  description: >-
+    Reduced models of 1D1V Vlasov–Poisson against a full-order solver: POD, PSD, symplectic
+    autoencoders and dynamical low-rank approximation.
+
+- title: "ReducedPrecision.jl"
+  path: https://github.com/michakraus/ReducedPrecision.jl
+  description: >-
+    Numerical experiments with reduced floating-point precision and geometric integrators.
+
+- title: "SolverBenchmark.jl"
+  path: https://github.com/michakraus/SolverBenchmark.jl
+  description: >-
+    A benchmark of nonlinear solver methods and packages.

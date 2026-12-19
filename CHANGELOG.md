@@ -12,3 +12,15 @@ entries are dated, newest first.
 - The software entries Research Harness, quarto-report, and the example repositories of the
   papers on SPARK methods and on symplectic Runge–Kutta methods for degenerate Lagrangian systems.
 - `publish.yml`, which renders the site and deploys it to GitHub Pages on every push to `main`.
+- The section "Research Projects", from `projects.yml`: ParticleRemapping.jl,
+  VlasovReductionBenchmark.jl, ReducedPrecision.jl and SolverBenchmark.jl.
+- The section "Paper companions", from `papers.yml`: the repositories of the papers on symplectic
+  Runge–Kutta methods and on SPARK methods for degenerate Lagrangian systems, and on degenerate
+  variational integrators.
+
+### Changed
+
+- The paper repositories move from the software list to "Paper companions"; the software list
+  holds ResearchHarness, linked to its repository. quarto-report is no longer listed.
+- The introductory sentence of the reports section is removed.
+- The site renders only the `.qmd` pages, so `CHANGELOG.md` is no longer a page of the site.

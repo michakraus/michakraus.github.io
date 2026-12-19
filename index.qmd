@@ -11,6 +11,18 @@ listing:
     date-format: "YYYY-MM-DD"
     filter-ui: false
     sort-ui: false
+  - id: projects
+    contents: projects.yml
+    type: grid
+    fields: [title, description]
+    grid-columns: 2
+    max-description-length: 400
+  - id: papers
+    contents: papers.yml
+    type: grid
+    fields: [title, description]
+    grid-columns: 2
+    max-description-length: 400
   - id: software
     contents: software.yml
     type: grid
@@ -25,6 +37,16 @@ listing:
 :::
 
 [All reports](reports.qmd)
+
+## Research Projects
+
+::: {#projects}
+:::
+
+## Paper companions
+
+::: {#papers}
+:::
 
 ## Software
 

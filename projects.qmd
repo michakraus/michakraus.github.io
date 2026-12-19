@@ -1,0 +1,9 @@
+---
+title: "Research Projects"
+listing:
+  contents: projects.yml
+  type: grid
+  fields: [title, description]
+  grid-columns: 2
+  max-description-length: 400
+---

@@ -1,0 +1,9 @@
+---
+title: "Paper companions"
+listing:
+  contents: papers.yml
+  type: grid
+  fields: [title, description]
+  grid-columns: 2
+  max-description-length: 400
+---

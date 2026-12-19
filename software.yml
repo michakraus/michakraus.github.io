@@ -1,25 +1,6 @@
-- title: "Research Harness"
-  path: https://michakraus.github.io/ResearchHarness/
+- title: "ResearchHarness"
+  path: https://github.com/michakraus/ResearchHarness
   description: >-
     Configuration, safety settings and working environment for coding agents on research
     software: one shared set of instructions, skills, sub-agents, permissions and guard hooks for
-    four agent frontends. Documentation and source on GitHub.
-
-- title: "quarto-report"
-  path: https://github.com/michakraus/quarto-report
-  description: >-
-    The Quarto format of these reports: HTML and a PDF typeset by Typst, a filter that repairs the
-    TeX-to-Typst math translation, marks for AI-written passages, and a reusable workflow that
-    publishes a report to GitHub Pages.
-
-- title: "SPARK Methods for Degenerate Lagrangian Systems"
-  path: https://michakraus.github.io/paper-spark-methods-for-degenerate-lagrangian-systems/stable/
-  description: >-
-    The examples of the paper of the same title: the numerical experiments and their plots, with
-    the integrators of GeometricIntegrators.jl and the problems of GeometricProblems.jl.
-
-- title: "Symplectic Runge–Kutta Methods for Degenerate Lagrangian Systems"
-  path: https://michakraus.github.io/paper-srk-methods-for-degenerate-lagrangian-systems/stable/
-  description: >-
-    The examples of the paper of the same title: the numerical experiments and their plots, with
-    the integrators of GeometricIntegrators.jl and the problems of GeometricProblems.jl.
+    four agent frontends.

@@ -1,0 +1,17 @@
+- title: "paper-srk-methods-for-degenerate-lagrangian-systems"
+  path: https://github.com/michakraus/paper-srk-methods-for-degenerate-lagrangian-systems
+  description: >-
+    Companion to the paper *Symplectic Runge–Kutta Methods for Degenerate Lagrangian Systems*:
+    the numerical experiments and their plots.
+
+- title: "paper-spark-methods-for-degenerate-lagrangian-systems"
+  path: https://github.com/michakraus/paper-spark-methods-for-degenerate-lagrangian-systems
+  description: >-
+    Companion to the paper *SPARK Methods for Degenerate Lagrangian Systems*: the numerical
+    experiments and their plots.
+
+- title: "paper-degenerate-variational-integrators"
+  path: https://github.com/michakraus/paper-degenerate-variational-integrators
+  description: >-
+    Companion to the paper *Degenerate Variational Integrators*: the numerical experiments and
+    their plots.

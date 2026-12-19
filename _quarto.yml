@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - "*.qmd"
 
 website:
   title: "Michael Kraus"
@@ -12,6 +14,10 @@ website:
         text: Home
       - href: reports.qmd
         text: Reports
+      - href: projects.qmd
+        text: Research Projects
+      - href: papers.qmd
+        text: Paper companions
       - href: software.qmd
         text: Software
     right:
