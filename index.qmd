@@ -21,9 +21,6 @@ listing:
 
 ## Reports
 
-Research reports, each with an HTML version and a PDF.
-Human authors and AI systems write them together, and each report says who wrote what.
-
 ::: {#recent-reports}
 :::
 
