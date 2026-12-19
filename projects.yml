@@ -1,5 +1,5 @@
 - title: "ParticleRemapping.jl"
-  path: https://github.com/michakraus/ParticleRemapping.jl
+  path: https://michakraus.github.io/ParticleRemapping.jl/dev/
   description: >-
     Symplectic remapping, projection and redistribution of weighted particle-in-cell markers.
 
@@ -10,11 +10,11 @@
     autoencoders and dynamical low-rank approximation.
 
 - title: "ReducedPrecision.jl"
-  path: https://github.com/michakraus/ReducedPrecision.jl
+  path: https://michakraus.github.io/ReducedPrecision.jl/stable/
   description: >-
     Numerical experiments with reduced floating-point precision and geometric integrators.
 
 - title: "SolverBenchmark.jl"
-  path: https://github.com/michakraus/SolverBenchmark.jl
+  path: https://michakraus.github.io/SolverBenchmark.jl/stable/
   description: >-
     A benchmark of nonlinear solver methods and packages.

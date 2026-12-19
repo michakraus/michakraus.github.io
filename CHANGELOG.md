@@ -27,3 +27,5 @@ entries are dated, newest first.
 - The paper companions carry the titles of their papers and link to their documentation sites,
   which hold the plots.
 - The menu names the two new sections "Projects" and "Papers"; their pages keep the full titles.
+- ParticleRemapping.jl, ReducedPrecision.jl, SolverBenchmark.jl and ResearchHarness link to their
+  documentation sites. VlasovReductionBenchmark.jl has none and links to its repository.
