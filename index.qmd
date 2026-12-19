@@ -1,0 +1,35 @@
+---
+title: "Michael Kraus"
+subtitle: "Max-Planck-Institut für Plasmaphysik · Numerical Methods in Plasma Physics"
+listing:
+  - id: recent-reports
+    contents: reports.yml
+    type: table
+    fields: [date, title, description]
+    sort: "date desc"
+    max-items: 5
+    date-format: "YYYY-MM-DD"
+    filter-ui: false
+    sort-ui: false
+  - id: software
+    contents: software.yml
+    type: grid
+    fields: [title, description]
+    grid-columns: 2
+    max-description-length: 400
+---
+
+## Reports
+
+Research reports, each with an HTML version and a PDF.
+Human authors and AI systems write them together, and each report says who wrote what.
+
+::: {#recent-reports}
+:::
+
+[All reports](reports.qmd)
+
+## Software
+
+::: {#software}
+:::

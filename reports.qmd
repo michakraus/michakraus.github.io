@@ -1,0 +1,14 @@
+---
+title: "Reports"
+listing:
+  contents: reports.yml
+  type: table
+  fields: [date, title, description]
+  sort: "date desc"
+  date-format: "YYYY-MM-DD"
+  sort-ui: true
+  filter-ui: true
+---
+
+Each report has an HTML version and a PDF, and a section that names each author's contribution
+and each use of an AI system.
